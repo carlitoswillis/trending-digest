@@ -4,7 +4,7 @@
     {
       "archived": false,
       "brief": null,
-      "delta": 2146,
+      "delta": 2149,
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "fallback": false,
       "forks": 1425,
@@ -17,7 +17,7 @@
       "owner": "backnotprop",
       "rank": 1,
       "repo": "plannotator",
-      "stars": 14676,
+      "stars": 14679,
       "topics": [
         "agents",
         "claude-code",
@@ -47,7 +47,7 @@
       "owner": "google-labs-code",
       "rank": 2,
       "repo": "stitch-skills",
-      "stars": 12329,
+      "stars": 12333,
       "topics": [],
       "weeks": 1
     },
@@ -67,14 +67,14 @@
       "owner": "GoogleChrome",
       "rank": 3,
       "repo": "modern-web-guidance-src",
-      "stars": 10532,
+      "stars": 10535,
       "topics": [],
       "weeks": 1
     },
     {
       "archived": false,
       "brief": null,
-      "delta": 13460,
+      "delta": 13462,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "fallback": false,
       "forks": 4613,
@@ -87,7 +87,7 @@
       "owner": "alibaba",
       "rank": 4,
       "repo": "open-code-review",
-      "stars": 55716,
+      "stars": 55718,
       "topics": [
         "agent",
         "agent-skills",
@@ -114,7 +114,7 @@
       "owner": "mvanhorn",
       "rank": 5,
       "repo": "last30days-skill",
-      "stars": 73486,
+      "stars": 73490,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -155,7 +155,7 @@
       "owner": "ChromeDevTools",
       "rank": 6,
       "repo": "chrome-devtools-mcp",
-      "stars": 59041,
+      "stars": 59044,
       "topics": [
         "browser",
         "chrome",
@@ -174,7 +174,7 @@
       "delta": null,
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "fallback": false,
-      "forks": 1511,
+      "forks": 1512,
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
       "is_new": true,
       "language": "Python",
@@ -184,7 +184,7 @@
       "owner": "tradermonty",
       "rank": 7,
       "repo": "claude-trading-skills",
-      "stars": 8077,
+      "stars": 8079,
       "topics": [],
       "weeks": 1
     },
@@ -204,7 +204,7 @@
       "owner": "ag-ui-protocol",
       "rank": 8,
       "repo": "ag-ui",
-      "stars": 21392,
+      "stars": 21393,
       "topics": [
         "ag-ui-protocol",
         "agent-frontend",
@@ -217,7 +217,7 @@
     {
       "archived": false,
       "brief": null,
-      "delta": 3030,
+      "delta": 3032,
       "description": "An open source design system that's fully customizable and agent ready",
       "fallback": false,
       "forks": 2558,
@@ -230,7 +230,7 @@
       "owner": "meta",
       "rank": 9,
       "repo": "astryx",
-      "stars": 32587,
+      "stars": 32589,
       "topics": [],
       "weeks": 2
     },
@@ -250,14 +250,14 @@
       "owner": "pookjw",
       "rank": 10,
       "repo": "HermesEnabler",
-      "stars": 2449,
+      "stars": 2450,
       "topics": [],
       "weeks": 1
     },
     {
       "archived": false,
       "brief": null,
-      "delta": 1581,
+      "delta": 1583,
       "description": "The personal finance app for everyone (by everyone)",
       "fallback": false,
       "forks": 1535,
@@ -270,7 +270,7 @@
       "owner": "we-promise",
       "rank": 11,
       "repo": "sure",
-      "stars": 17584,
+      "stars": 17586,
       "topics": [],
       "weeks": 2
     },
@@ -290,7 +290,7 @@
       "owner": "dream-num",
       "rank": 12,
       "repo": "univer",
-      "stars": 31472,
+      "stars": 31476,
       "topics": [
         "board",
         "collaboration",
@@ -331,7 +331,7 @@
       "owner": "kajisho5",
       "rank": 13,
       "repo": "ffmpeg-skill",
-      "stars": 10255,
+      "stars": 10261,
       "topics": [
         "agent-skills",
         "ai-agents",
